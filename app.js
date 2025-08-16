@@ -299,5 +299,6 @@ document.getElementById("save-edit").addEventListener("click", (e) => {
 // On load: send user to right place
 window.addEventListener("load", () => {
   const session = load(K_SESSION, null);
-  showView(session ? "dashboard" : "home");
+  showView(session ? "home" : "home");
+
 });
